@@ -1,7 +1,10 @@
 ## Papers
 [Sobel optimization](https://www.sciencedirect.com/science/article/pii/S0743731523000400)
+
 [Image segmentation for medical imaging](https://link.springer.com/article/10.1007/s11042-016-3884-2)
+
 [Watershed algorithm for segmentation](https://arxiv.org/abs/2410.08946)
+
 [Region Growing algorithm for segmentation](https://ieeexplore.ieee.org/abstract/document/6567931)
 
 ## Code references
