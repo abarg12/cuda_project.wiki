@@ -1,6 +1,7 @@
-## Papers
+# Papers
 
 ### Image Segmentation
+
 [Sobel optimization](https://www.sciencedirect.com/science/article/pii/S0743731523000400)
 
 [Image segmentation for medical imaging](https://link.springer.com/article/10.1007/s11042-016-3884-2)
@@ -10,15 +11,23 @@
 [Region Growing algorithm for segmentation](https://ieeexplore.ieee.org/abstract/document/6567931)
 
 ### Feature Extraction
+
 [SIFT Feature Extraction](https://www.sciencedirect.com/science/article/pii/S0743731518307858?casa_token=f8ahoZENU5IAAAAA:g5pixo_Jv4vdvuF0MPChzvQ_KVAPrwEnTDn7jgt4juxJNOtzNUTMJxjw7QWU8JBqpip3F4g33bI)
 
-## Code references
+<br>
+
+# Code references
+
 [Image Processing Repo](https://github.com/Yuhala/image-processing-cpp/tree/master)
 
-## Tutorials and misc.
+[Sift Implementation in C++](https://github.com/kannavkm/SIFT/blob/main/src/sift.cpp)
+
+<br>
+
+# Tutorials and misc.
 [Canny Edge detection](https://justin-liang.com/tutorials/canny/)
 
-
+<br>
 
 ## Other Notes:
 
