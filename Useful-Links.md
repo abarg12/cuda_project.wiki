@@ -5,6 +5,8 @@
 
 [Watershed algorithm for segmentation](https://arxiv.org/abs/2410.08946)
 
+[SIFT Feature Extraction](https://www.sciencedirect.com/science/article/pii/S0743731518307858?casa_token=f8ahoZENU5IAAAAA:g5pixo_Jv4vdvuF0MPChzvQ_KVAPrwEnTDn7jgt4juxJNOtzNUTMJxjw7QWU8JBqpip3F4g33bI)
+
 [Region Growing algorithm for segmentation](https://ieeexplore.ieee.org/abstract/document/6567931)
 
 ## Code references
