@@ -32,6 +32,8 @@
 
 [Sift C++ by dbarac](https://github.com/dbarac/sift-cpp/blob/master/src/sift.cpp)
 
+[Well-documented SIFT repo](https://github.com/snowiow/SIFT)
+
 <br>
 
 # Tutorials and misc.
