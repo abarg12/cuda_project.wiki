@@ -34,6 +34,8 @@
 
 [Well-documented SIFT repo](https://github.com/snowiow/SIFT)
 
+[Old Sift implementation based on original SIFT++](https://github.com/davidstutz/vedaldi2006-siftpp)
+
 <br>
 
 # Tutorials and misc.
