@@ -16,6 +16,10 @@
 
 [SIFT](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6832074)
 
+[SIFT Paper With Good Images](https://www.uni-weimar.de/fileadmin/user/fak/medien/professuren/Virtual_Reality/documents/publications/2007-SIFT-GPU-WSCG2007.pdf)
+
+[SIFT 2009 paper](https://ieeexplore.ieee.org/document/5289155)
+
 [KAZE Feature Extraction](https://link.springer.com/article/10.1007/s11554-019-00861-2)
 
 <br>
@@ -25,6 +29,8 @@
 [Image Processing Repo](https://github.com/Yuhala/image-processing-cpp/tree/master)
 
 [Sift Implementation in C++](https://github.com/kannavkm/SIFT/blob/main/src/sift.cpp)
+
+[Sift C++ by dbarac](https://github.com/dbarac/sift-cpp/blob/master/src/sift.cpp)
 
 <br>
 
