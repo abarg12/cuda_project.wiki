@@ -12,7 +12,7 @@
 
 ### Feature Extraction
 
-[SIFT Feature Extraction](https://www.sciencedirect.com/science/article/pii/S0743731518307858?casa_token=f8ahoZENU5IAAAAA:g5pixo_Jv4vdvuF0MPChzvQ_KVAPrwEnTDn7jgt4juxJNOtzNUTMJxjw7QWU8JBqpip3F4g33bI)
+[SIFT Feature Extraction](https://link.springer.com/article/10.1007/s11554-014-0446-6)
 
 <br>
 
