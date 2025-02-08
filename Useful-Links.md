@@ -20,7 +20,7 @@
 
 [SIFT 2009 paper](https://ieeexplore.ieee.org/document/5289155)
 
-[KAZE Feature Extraction](https://link.springer.com/article/10.1007/s11554-019-00861-2)
+[Detailed Description of SIFT acceleration with GPU](https://www.scirp.org/journal/paperinformation?paperid=73133&utm_source=chatgpt.com)
 
 <br>
 
