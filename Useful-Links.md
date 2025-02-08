@@ -22,6 +22,8 @@
 
 [Detailed Description of SIFT acceleration with GPU](https://www.scirp.org/journal/paperinformation?paperid=73133&utm_source=chatgpt.com)
 
+[HartSIFT](https://ieeexplore.ieee.org/document/8368358)
+
 <br>
 
 # Code references
