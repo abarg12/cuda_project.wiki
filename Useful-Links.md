@@ -41,6 +41,9 @@
 <br>
 
 # Tutorials and misc.
+
+[Intro to SIFT](https://medium.com/@deepanshut041/introduction-to-sift-scale-invariant-feature-transform-65d7f3a72d40)
+
 [Canny Edge detection](https://justin-liang.com/tutorials/canny/)
 
 <br>
