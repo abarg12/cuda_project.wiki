@@ -16,6 +16,8 @@
 
 [SIFT GPU optimizations 2019](https://www.sciencedirect.com/science/article/abs/pii/S0743731518307858)
 
+[UofA SIFT CUDA optimization](https://www2.cs.arizona.edu/people/kingmahdi/Files/siftcu_csse.pdf)
+
 <br>
 
 # Code references
