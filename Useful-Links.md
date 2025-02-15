@@ -18,6 +18,8 @@
 
 [UofA SIFT CUDA optimization](https://www2.cs.arizona.edu/people/kingmahdi/Files/siftcu_csse.pdf)
 
+[CPU & GPU optimization paper 2009](https://ieeexplore.ieee.org/abstract/document/5346612)
+
 <br>
 
 # Code references
