@@ -14,6 +14,8 @@
 
 [HartSIFT](https://ieeexplore.ieee.org/document/8368358)
 
+[SIFT GPU optimizations 2019](https://www.sciencedirect.com/science/article/abs/pii/S0743731518307858)
+
 <br>
 
 # Code references
