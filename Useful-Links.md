@@ -36,6 +36,8 @@
 
 [Old Sift implementation based on original SIFT++](https://github.com/davidstutz/vedaldi2006-siftpp)
 
+[CudaSIFT](https://github.com/Celebrandil/CudaSift)
+
 <br>
 
 # Tutorials and misc.
