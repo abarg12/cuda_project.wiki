@@ -22,6 +22,8 @@
 
 [Optimized SIFT for ophthalmoscope](https://www.sciencedirect.com/science/article/abs/pii/S0030402617311440)
 
+[Tracking objects with SIFT as subprocess](https://www.sciencedirect.com/science/article/pii/S107731421300194X#s0150)
+
 <br>
 
 # Code references
