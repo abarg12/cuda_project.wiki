@@ -44,6 +44,8 @@
 
 # Tutorials and misc.
 
+[2007 Developer's Guide to Image Convolution with CUDA](https://developer.download.nvidia.com/compute/cuda/1.1-Beta/x86_64_website/projects/convolutionSeparable/doc/convolutionSeparable.pdf)
+
 [Intro to SIFT](https://medium.com/@deepanshut041/introduction-to-sift-scale-invariant-feature-transform-65d7f3a72d40)
 
 [Canny Edge detection](https://justin-liang.com/tutorials/canny/)
