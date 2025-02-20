@@ -8,7 +8,7 @@
 
 [SIFT Paper With Good Images](https://www.uni-weimar.de/fileadmin/user/fak/medien/professuren/Virtual_Reality/documents/publications/2007-SIFT-GPU-WSCG2007.pdf)
 
-[SIFT 2009 paper](https://ieeexplore.ieee.org/document/5289155)
+[SIFT generic acceleration with GPU 2009](https://ieeexplore.ieee.org/document/5289155)
 
 [Detailed Description of SIFT acceleration with GPU](https://www.scirp.org/journal/paperinformation?paperid=73133&utm_source=chatgpt.com)
 
