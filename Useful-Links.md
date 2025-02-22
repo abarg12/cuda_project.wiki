@@ -40,6 +40,8 @@
 
 [CudaSIFT](https://github.com/Celebrandil/CudaSift)
 
+[PopSIFT, a modern CUDA implementation of SIFT](https://github.com/alicevision/popsift)
+
 <br>
 
 # Tutorials and misc.
