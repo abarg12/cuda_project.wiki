@@ -42,6 +42,8 @@
 
 [PopSIFT, a modern CUDA implementation of SIFT](https://github.com/alicevision/popsift)
 
+[SIFTGPU](https://github.com/pitzer/SiftGPU)
+
 <br>
 
 # Tutorials and misc.
