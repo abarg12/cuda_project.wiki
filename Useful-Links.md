@@ -27,6 +27,7 @@
 <br>
 
 # Code references
+[OpenSIFT, a popular and well-maintained implementation of SIFT](https://github.com/robwhess/opensift/tree/master)
 
 [Image Processing Repo](https://github.com/Yuhala/image-processing-cpp/tree/master)
 
